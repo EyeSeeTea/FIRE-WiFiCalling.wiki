@@ -12,10 +12,12 @@ Any button click will dismiss the dialog and returns the clicked button name as 
 fireDialogOptions = {
   title: string,      // Dialog title
   content: string,    // Dialog body
-  buttons: { 
-    label: string,    // Button text, also used as dialog result
-    color: string     // Use any color name defined in variables.scss
-  } 
+  buttons: [
+    { 
+       label: string,    // Button text, also used as dialog result
+       color: string     // Use any color name defined in variables.scss
+    } 
+  ]
 }
 ``` 
 ## Examples
