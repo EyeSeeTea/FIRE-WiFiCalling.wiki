@@ -1,14 +1,12 @@
- ## Dialogs
+## Usage
 
- #### Usage
-
-First make sure `SharedModule` is imported in module your working in.
+First make sure `SharedModule` is imported in the module your working in.
 
 The dialog accepts title, content and an array of buttons.
 
-Any button click will end in dismissing the dialog and returns the clicked button name as a result
+Any button click will dismiss the dialog and returns the clicked button name as a result
 
-Dialog Options format
+**Dialog options:**
 
 ```ts
 fireDialogOptions = {
@@ -20,9 +18,9 @@ fireDialogOptions = {
   } 
 }
 ``` 
- ### Examples
+## Examples
 
- #### Example for showing an error message: 
+### Example for showing an error message: 
 
 ```ts
 import { ModalController } from 'ionic-angular';
@@ -46,7 +44,7 @@ export class AnyComponent {
 }
 ```
 
- #### Example for showing confirmation dialog with result
+### Example for showing confirmation dialog with result
 
 ```ts
 import { ModalController } from 'ionic-angular';
