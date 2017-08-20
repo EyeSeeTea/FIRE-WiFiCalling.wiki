@@ -1,6 +1,6 @@
 ## Usage
 
-First make sure `SharedModule` is imported in the module your working in.
+First make sure `SharedModule` is imported in the module you are working in.
 
 The dialog accepts title, content and an array of buttons.
 
