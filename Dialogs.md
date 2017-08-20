@@ -14,8 +14,9 @@ fireDialogOptions = {
   content: string,    // Dialog body
   buttons: [
     { 
-       label: string,    // Button text, also used as dialog result
+       label: string,    // Button text
        color: string     // Use any color name defined in variables.scss
+       value: string     // Used for dialog result
     } 
   ]
 }
@@ -62,17 +63,17 @@ export class AnyComponent {
          title: 'Confirmation!',
          content: 'Are you sure?',
          buttons: [
-           { label: 'Yes', color: 'primary' },
-           { label: 'No', color: 'danger' }
+           { label: 'Yes', value: 'yes', color: 'primary' },
+           { label: 'No', value: 'no', color: 'danger' }
          ]
       }; 
 
       const confirmationDialog = this.modalCtrl.create(DialogComponent, fireDialogOptions);
 
       confirmationDialog.onDidDismiss(result => {
-         if (result === 'Yes') {
+         if (result === 'yes') {
            // Yes clicked
-         } else if (result === 'No') {
+         } else if (result === 'no') {
            // No clicked
          } else { 
            // Dimissed without button click
