@@ -4,7 +4,7 @@ First make sure `SharedModule` is imported in the module you are working in.
 
 The dialog accepts title, content and an array of buttons.
 
-Any button click will dismiss the dialog and returns the clicked button name as a result
+Any button click will dismiss the dialog and returns the clicked button value as a result
 
 **Dialog options:**
 
