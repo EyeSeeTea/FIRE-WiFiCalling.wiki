@@ -25,7 +25,6 @@ export class SomeComponent {
 ```
 The code above will keep listening for state changes so you probably want to `unsubscribe()` from the store when the component is destroyed.
 
-If you only need to check for auth state without listening for its changes
 
 #### Example of getting loggedIn value without listening
 ```ts
