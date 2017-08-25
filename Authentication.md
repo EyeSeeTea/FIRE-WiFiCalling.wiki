@@ -12,6 +12,9 @@ export class SomeComponent {
    authObs: Subscription;
    $authState = this.store.select(fromAuth.getLoggedIn);
 
+   constructor(private store: Store<any>) {
+   }
+
    ngOnInit() {
       this.authObs = this.authState$.subscribe(authed => {
          console.log('auth state:', authed);
@@ -34,6 +37,9 @@ export class SomeComponent {
 
    $authState = this.store.select(fromAuth.getLoggedIn);
 
+   constructor(private store: Store<any>) {
+   }
+ 
    ngOnInit() {
       this.authObs = this.authState$.take(1).map(authed => {
          console.log('auth state:', authed);
