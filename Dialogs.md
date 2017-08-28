@@ -25,6 +25,8 @@ fireDialogOptions = {
 
 ### Example for showing an error message: 
 
+**Question (Jordi): is this up-to-date? It seems that instead of importing `DialogComponent` from `../shared/fire-dialog` one has to import `DialogComponent` from `../../shared/dialog/dialog`, at least that is currently the case in the development branch.**
+
 ```ts
 import { ModalController } from 'ionic-angular';
 import { DialogComponent } from '../shared/fire-dialog';
@@ -84,3 +86,5 @@ export class AnyComponent {
    }
 }
 ```
+
+**Another question (Jordi): it seems that there are no dialogs ready to show the errors as they appear in here for example: https://marvelapp.com/1d00fg0/screen/18291072**
