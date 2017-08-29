@@ -1,5 +1,5 @@
 
-To check if user is logged in, you can request the auth state from the store
+To check if user is logged in, you can get the auth state from the store
 
 #### Example of listening to auth state
 
@@ -10,7 +10,7 @@ import { getLoggedIn } from '../auth/reducers';
 export class SomeComponent {
 
    authObs: Subscription;
-   $authState = this.store.select(fromAuth.getLoggedIn);
+   $authState = this.store.select(getLoggedIn);
 
    constructor(private store: Store<any>) {
    }
